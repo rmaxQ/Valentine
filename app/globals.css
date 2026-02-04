@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffe4e6; /* Pudrowy róż tła */
+  --color-foreground: #881337; /* Ciemny róż tekstu */
+}
+
+/* Animacja pojawiania się */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  /* Opcjonalnie: Dodaj ładną czcionkę z Google Fonts, np. 'Nunito' lub 'Quicksand' */
+  font-family: system-ui, -apple-system, sans-serif; 
+}
